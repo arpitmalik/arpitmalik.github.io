@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arpit Malik | Frontend and mobile engineer</title>
 <link rel="canonical" href="https://arpitmalik.in/">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-icon.png">
 <meta name="google-site-verification" content="XVHUvGpqE301H1PgFWmuludOqfGJo2-2BvMcVM6sg_U">
 <meta property="og:title" content="Arpit Malik, frontend and mobile engineer">
-<meta property="og:description" content="Work at Adobe, MakeMyTrip and OLX, the Travlet app, and frontend mentoring.">
+<meta property="og:description" content="My work at Adobe, MakeMyTrip and OLX, Travlet, the trip budget app I built, and one-to-one frontend mentoring.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arpitmalik.in/">
-<meta property="og:image" content="https://arpitmalik.in/img/share.jpg">
+<meta property="og:image" content="https://arpitmalik.in/img/share-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Arpit Malik is a frontend and mobile engineer at Adobe, working in React, React Native and TypeScript.">
 <meta name="theme-color" content="#93cdff">
@@ -146,34 +148,6 @@
   </div>
 </div></section>
 
-<section class="band tools" id="tools"><div class="in">
-  <h2>Small tools for small annoyances</h2>
-  <div class="pair">
-    <article>
-      <h3>Uncheck GitHub</h3>
-      <p>A Chrome extension that clears every “Viewed” tick on a pull request, so you can review it again from the top. <a href="https://github.com/arpitmalik/uncheck-github-extension">See the code</a></p>
-      <div class="demo files">
-        <div id="files"></div>
-        <button class="btn fill" id="uncheck">Uncheck viewed files</button>
-      </div>
-    </article>
-    <article>
-      <h3>Audiobook speed calculator</h3>
-      <p>How long will it really take at 1.5x? Part of a small, installable time calculator. <a href="https://arpitmalik.github.io/timeCalculator/">Open the full one</a></p>
-      <div class="demo">
-        <div>
-          <label>Hours of audio <input type="number" id="hours" min="0" max="200" step="0.5" value="11.5"></label>
-          <label>Speed, <span id="rate" style="margin-right:auto">1.5x</span> <input type="range" id="speed" min="1" max="3" step="0.25" value="1.5"></label>
-        </div>
-        <div><output id="left" for="hours speed">7h 40m</output><p id="saved">3h 50m saved</p></div>
-      </div>
-    </article>
-  </div>
-  <ul class="more">
-    <li><a href="https://x.com/MeProgressBot"><b>Progress Bot</b><span>A Twitter bot I ran in 2021. Post with #CallingItProgress and it cheered you on. It made 626 posts.</span><em>See its posts</em></a></li>
-  </ul>
-</div></section>
-
 <section class="band about" id="about"><div class="in">
   <div>
     <h2>A bit about me</h2>
@@ -257,20 +231,17 @@ $('[data-reel]').onclick=e=>{
 const shots=$$('#deck .shot'),picks=$$('.picks button');
 const pick=n=>{shots.forEach((e,i)=>e.dataset.at=(i-n+shots.length)%shots.length);picks.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
 picks.forEach((b,i)=>b.onclick=()=>pick(i));
-shots.forEach((e,i)=>e.onclick=()=>pick(i));
-
-/* extension demo */
-$('#files').innerHTML=['Cart.tsx','useCheckout.ts','PriceRow.tsx','Cart.test.tsx'].map((f,i)=>`<label><code>${f}</code><span><input type="checkbox" id="f${i}" checked> Viewed</span></label>`).join('');
-const un=$('#uncheck'),boxes=$$('#files input');
-const sync=()=>{un.textContent=boxes.some(b=>b.checked)?'Uncheck viewed files':'All clear. Tick them again'};
-boxes.forEach(b=>b.onchange=sync);
-un.onclick=()=>{const to=!boxes.some(b=>b.checked);boxes.forEach((b,i)=>setTimeout(()=>{b.checked=to;sync()},calm?0:i*90))};
-
-/* audiobook demo */
-const hm=m=>`${Math.floor(m/60)}h ${m%60}m`;
-const calc=()=>{const total=Math.round(Math.max(0,Math.min(200,+$('#hours').value||0))*60),s=+$('#speed').value,left=Math.round(total/s);
-  $('#rate').textContent=s+'x';$('#left').textContent=hm(left);$('#saved').textContent=hm(total-left)+' saved'};
-$('#hours').oninput=$('#speed').oninput=calc;calc();
+/* swipe on touch screens: the front phone follows the finger, and a short drag or flick changes it */
+const deck=$('#deck');let from=null,dx=0,when=0,swiped=false;
+const front=()=>shots.find(e=>e.dataset.at==='0');
+const drop=go=>{if(!from)return;const f=front();f.style.transition=f.style.transform='';from=null;
+  if(go){const n=shots.indexOf(f);pick((n+(dx<0?1:shots.length-1))%shots.length)}};
+deck.addEventListener('pointerdown',e=>{swiped=false;if(e.pointerType==='mouse'||!e.isPrimary)return;from={x:e.clientX,id:e.pointerId};dx=0;when=e.timeStamp});
+deck.addEventListener('pointermove',e=>{if(!from||e.pointerId!==from.id)return;dx=e.clientX-from.x;if(Math.abs(dx)<6)return;swiped=true;
+  const f=front();f.style.transition='none';f.style.transform=`translateX(${dx}px) rotate(${dx*.03}deg)`});
+deck.addEventListener('pointerup',e=>{if(from&&e.pointerId===from.id)drop(Math.abs(dx)>45||(Math.abs(dx)>18&&e.timeStamp-when<250))});
+deck.addEventListener('pointercancel',()=>drop(false));
+shots.forEach((e,i)=>e.onclick=()=>{if(!swiped)pick(i)});
 
 }</script>
 <!-- Cloudflare Web Analytics: page views only, no cookies -->
