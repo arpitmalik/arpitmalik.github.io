@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found | Arpit Malik</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#93cdff">
+<link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<script>try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mode='dark'}catch{}</script>
+<style>
+:root{color-scheme:light;--bg:#93cdff;--ink:#121419;--big:#121419}
+[data-mode=dark]{color-scheme:dark;--bg:#252d44;--ink:#f4f6fb;--big:#93cdff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:var(--bg);color:var(--ink);font:400 18px/1.5 "Archivo",Arial,sans-serif;text-align:center;overflow-x:clip}
+main{padding:clamp(28px,7vh,72px) 20px 0}
+h1{margin:0;font-size:clamp(30px,4.6vw,58px);font-stretch:118%;font-weight:800;letter-spacing:-.025em;line-height:1.05}
+p{margin:14px 0 0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:2px solid var(--ink);border-radius:99px;color:inherit;font-weight:650;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
+a:first-child,a:hover{background:var(--ink);color:var(--bg)}
+a:first-child:hover{background:#1f3df5;border-color:#1f3df5;color:#fff}
+:focus-visible{outline:3px solid #1f3df5;outline-offset:3px}[data-mode=dark] :focus-visible{outline-color:#93cdff}
+.big{--h:min(58vh,52vw,560px);position:relative;display:flex;justify-content:center;align-items:flex-end;margin-top:24px;color:var(--big);font-size:calc(var(--h)*.86);font-stretch:125%;font-weight:800;line-height:.74;letter-spacing:-.04em}
+.big span{padding-bottom:calc(var(--h)*.14)}
+.big img{height:var(--h);width:auto;display:block;margin-inline:calc(var(--h)*-.13);position:relative;z-index:1}
+</style>
+</head>
+<body>
+<main>
+  <h1>This page doesn't exist</h1>
+  <p>The link may be old or mistyped.</p>
+  <nav aria-label="Where to go"><a href="/">Go to the home page</a><a href="/resume/">See my resume</a></nav>
+</main>
+<div class="big" aria-hidden="true"><span>4</span><img src="/img/arpit.webp" width="300" height="393" alt=""><span>4</span></div>
+</body>
+</html>
