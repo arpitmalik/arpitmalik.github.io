@@ -1,316 +1,276 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Required meta tags -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Web developer and Blockchain Enthusiast">
-<meta name="author" content="Arpit Malik">
-<meta http-equiv="x-ua-compatible" content="ie=edge">
-<meta name="google-site-verification" content="XVHUvGpqE301H1PgFWmuludOqfGJo2-2BvMcVM6sg_U" />
-<meta name="theme-color" content="#028BB1" />
-
-<title>Arpit Malik</title>
-<link rel="icon" href="Images/AM.jpeg"sizes="16x16 32x32">
-<link rel="stylesheet" type="text/css" href="css/style.css">
-
-<!-- Bootstrap core CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css">
-
-<!-- Bootstrap core JavaScript -->
-<script src="vendor/jquery/jquery.min.js"></script>
-<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125563967-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-125563967-1');
-</script>
-
-
-<!-- Plugin JavaScript -->
-<script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-
-<!--Other Scripts-->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-<script src="https://cdn.rawgit.com/nnattawat/flip/master/dist/jquery.flip.min.js"></script>
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.css">
-<script type="text/javascript" src="app.js"></script>
-
-<!-- Font Awesome -->
-<script src="https://use.fontawesome.com/c3d7b6c93f.js"></script>   	
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arpit Malik | Frontend and mobile engineer</title>
+<link rel="canonical" href="https://arpitmalik.in/">
+<link rel="icon" href="Images/AM.jpeg">
+<meta name="google-site-verification" content="XVHUvGpqE301H1PgFWmuludOqfGJo2-2BvMcVM6sg_U">
+<meta property="og:title" content="Arpit Malik, frontend and mobile engineer">
+<meta property="og:description" content="Work at Adobe, MakeMyTrip and OLX, the Travlet app, and frontend mentoring.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arpitmalik.in/">
+<meta property="og:image" content="https://arpitmalik.in/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Arpit Malik is a frontend and mobile engineer at Adobe, working in React, React Native and TypeScript.">
+<meta name="theme-color" content="#93cdff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="site.css" id="css">
+<script>try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mode='dark'}catch{}</script>
 </head>
-
 <body>
+<a class="skip" href="#work">Skip to work</a>
+<header><div class="in">
+  <a href="#top"><b>Arpit Malik</b></a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#travlet">Travlet</a>
+    <a href="#mentoring">Mentoring</a>
+    <a href="#videos">Videos</a>
+    <a href="resume/">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="mode" id="mode" type="button" aria-pressed="false" aria-label="Dark theme"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><mask id="moon"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><circle class="bite" cx="17" cy="7.5" r="6.5" fill="#000"/></mask><circle class="disc" cx="12" cy="12" r="5" fill="currentColor" mask="url(#moon)"/><g class="rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6M18 18l1.4 1.4M4.6 19.4 6 18M18 6l1.4-1.4"/></g></svg></button>
+</div></header>
 
-<!--Preloader-->	
-<div class="spinner-wrapper">
-	<div class="spinner"></div>
-</div>
-
-<!-- Hero Section -->
-<section class="hero-image" id="top">
-	<div class="hero-text">
-		<div class="row">
-			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-				<h1>Hello, I'm <span style="color: #028BB1; font-weight: bold;">Arpit Malik</span>.<br> I develop
-				<span class="txt-rotate" data-period="100" data-rotate='[ "web applications ", "corporate websites", "UI/UX design" ]'></span>.
-				</h1>
-				<a href="#about"><button class="get-btn"> Know More</button></a>
-			</div>
-   		</div>
-	</div>
-</section>
-<!-- End of Hero Section -->
-
-<!-- Navbar -->
-<nav class="navbar sticky-top navbar-toggleable-sm navbar-light bg-faded" style="background-color: #EEEEEE; min-height: 80px; ">
-	<a class="navbar-brand mx-auto" href="#top"><img src="Images/AM.jpeg" height="50px" width="50px;" style="border-radius: 50%" id="logo-btn"></a>
-    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-		<span class="navbar-toggler-icon"></span>
-	</button>
-	<div class="collapse navbar-collapse" id="navbarSupportedContent">
-		<ul class="navbar-nav mx-auto">
-  			<li class="nav-item">
-    			<a class="nav-link" href="#top" style="color: black;">Home</a>
-  			</li>
-  			<li class="nav-item">
-    			<a class="nav-link" href="#about" style="color: black;">About</a>
-  			</li>
-  			<li class="nav-item">
-    			<a class="nav-link" href="https://arpitmalik.github.io/myresume/" style="color: black;">Resume</a>
-  			</li>
-  			<li class="nav-item" >
-    			<a class="nav-link " href="#myprojects" style="color: black;">Projects</a>
-  			</li>
-  			<li class="nav-item">
-    			<a class="nav-link" href="#contact" style="color: black;">Contact Me</a>
-  			</li>
-		</ul>
-	</div>
-</nav>
-<!-- End of NAvbar -->
-
-<!-- About Section-->
-<section class="container-fluid" id="about">
-	<br><br><br>
-	<h1 class="about">About</h1>
-	<br><br>
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-				<center><img class="img-fluid about-image" src="Images/myimage.jpg" alt="my image"></center>
-				<br>
-				<h4 style="text-align: center; color:#626262">Who's this guy?</h4>
-				<p class="ptext">
-					I'm a Front End Developer and Blockchain enthusiast based in India <img src="Images/india.png">.<br>
-					I have serious passion for UI effects, animations and creating intuitive, dynamic user experiences.<br>
-					<a href="#contact" style="color: #028BB1; font-weight: bold;">Let's make something special.</a>
-				</p>
-			</div>
-		</div>
-		<br><br><br>
-	</div>
-</section>
-<!-- End Of about section -->
-
-<!-- Projects -->
-<section id="myprojects" class="bgcolor">
-	<br><br>
-	<br><h1 class="Projects">Projects</h1>
-	<br>
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">					
-				<div id="cabin">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/cabin.png" alt="Cabin">
-					</div>
-					<div class="back" style="background-color: #BA4C63; padding: 12px;">
-						<h3>React-Player</h3>
-						<p style="color: white">A web app just like youtube made completely with React JS</p>
-						<p> Used React JS, Youtube Search API and JQuery</p>
-						<p style="color: white">Link: <a href="https://github.com/arpitmalik/React-Player" target="_blank">Click here (Github Link)</a></p>
-					</div>
-				 </div>
-			</div>
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">
-				<div id="circus">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/circus.png" alt="Circus">
-					</div>
-					<div class="back" style="background-color: #130F0F; padding: 12px;">
-						<h3 style="color: #848689">The Flatlander Store</h3>
-						<p style="color: white">A gem selling store made entirely using Angular.js</p>
-						<p style="color: #848689"> Used Angular JS, Bootstrap 4, HTML 5 & CSS 3</p>
-						<p style="color: white">Link: <a href="https://arpitmalik.github.io/FlatLander-Store/" target="_blank" style="color: #848689">Click here</a></p>
-					</div>
-				 </div>
-			</div>
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">
-				<div id="cake">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/cake.png" alt="Cake" />
-					</div>
-					<div class="back" style="background-color: #1FA4B6; padding: 12px;">
-						<h3>The Neighbourhood Map</h3>
-						<p style="color: white">A map that shows nearby places with details.</p>
-		    			<p> Used Knockout JS, Google Maps API, JQuery & Wikipedia API</p>
-						<p style="color: white">Link: <a href="https://arpitmalik.github.io/Neighborhood-Map/" target="_blank">Click here</a></p>
-					</div>
-				 </div>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">	
-				<div id="game">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/game.png" alt="Game">
-					</div>
-					<div class="back" style="background-color: #1D83C1; padding: 12px;">
-						<h3>The Item Catalog</h3>
-						<p style="color: white">Application that provides a list of items as well as provide a user registration and authentication system.</p>
-						<p> Used Python 3, HTML and CSS</p>
-						<p style="color: white">Link: <a href="https://github.com/arpitmalik/itemCatalog" target="_blank">Click here (Github Link)</a></p>
-					</div>
-				 </div>
-			</div>
-			
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">
-				<div id="safe">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/safe.png" alt="Safe">
-					</div>
-					<div class="back" style="background-color: #1FA4B6; padding: 12px; min-height: 230px;">
-						<h3>FreshTomatoes</h3>
-						<p style="color: white">Movie Trailer Website made with python 2.</p>
-						 <p> Used python 2</p>
-						<p style="color: white">Link: <a href="https://github.com/arpitmalik/freshtomatoes" target="_blank">Click here (Github Link)</a></p>
-					</div>
-				 </div>	
-			</div>
-			<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12" id="ProjectsPics" style="min-height: 300px;">			
-				<div id="submarine">
-					<div class="front">
-						<img class="img-fluid" src="Images/Projects/submarine.png" alt="Sub">
-					</div>
-					<div class="back" style="background-color: #1FA4B6; padding: 12px;">
-						<h3>Several mini projects</h3>
-						<p style="color: white">All of them are available on my codepen profile. Check it out by clicking the link below.</p>
-						 <p> Using HTML, CSS, Javascript and JQuery.</p>
-						<p style="color: white">Link: <a href="https://codepen.io/arpitmalik/" target="_blank">Click here (Codepen Profile)</a></p>
-					</div>
-				 </div>
-			</div>
-		</div>
-	<br>
-	</div>
-</section>
-<!-- End of Projects section -->
-
-<br>
-<br>
-
-
-<!-- Footer Section -->
-<section class="footer_bg" id="contact">
-	<h1 class="footer_header">Contact Me</h1>
-	<br>
-	<div class="row">
-		<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-			<center>
-			<a href="https://www.facebook.com/arpitmalik04" target="_blank"><i class="fa fa-facebook-official fa-3x"></i></a>
-			&emsp;
-			<a href="https://codepen.io/arpitmalik" target="_blank"><i class="fa fa-codepen fa-3x"></i></a>
-			&emsp;
-			<a href="https://github.com/arpitmalik" target="_blank"><i class="fa fa-github fa-3x"></i></a>
-			&emsp;
-			<a href="https://www.instagram.com/arpitcodes/" target="_blank"><i class="fa fa-instagram fa-3x"></i></a>
-			&emsp;
-			<a href="https://www.linkedin.com/in/arpitmalik"  target="_blank"><i class="fa fa-linkedin-square fa-3x"></i></a>
-			</center>
-		</div>
-	</div>	
-	<br>
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" >
-				<p class="footer_text">Have a project for me in mind?<br>Looking for a web developer?<br>Want to get in touch with me?<br>Just drop in your query.<br>I will get back to you asap.</p>
-			</div>
-			<div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" style="margin-top: 30px;">
-                <form class="form" role="form" autocomplete="off" action="https://formspree.io/arpitmalik04@gmail.com" method="POST">
-                    <fieldset>
-                        <label for="name2" class="mb-0">Name</label>
-                        <div class="row mb-1">
-                            <div class="col-lg-12">
-                                <input type="text" name="name" id="name" class="form-control" required="">
-                            </div>
-                        </div>
-                        <label for="email2" class="mb-0">Email</label>
-                        <div class="row mb-1">
-                            <div class="col-lg-12">
-                                <input type="text" name="email" id="email" class="form-control" required="">
-                            </div>
-                        </div>
-                        <label for="message2" class="mb-0">Message</label>
-                        <div class="row mb-1">
-                            <div class="col-lg-12">
-                                <textarea rows="6" name="message" id="message" class="form-control" required=""></textarea>
-                            </div>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-lg float-right">Send Message</button>
-                    </fieldset>
-                    </form>
-            </div>
-		</div>	
-		<br>
-    </div> 	
+<main id="top">
+<section class="hero" id="hero">
+  <h1 class="name" id="name"><span class="sr">Arpit Malik</span><span class="w" aria-hidden="true">ARPIT</span><span class="w" aria-hidden="true">MALIK</span></h1>
+  <img class="face" src="img/arpit.webp" width="300" height="393" alt="Arpit Malik, smiling, in a navy jacket" fetchpriority="high">
+  <div class="say">
+    <p class="big">I build web and mobile apps, and make slow ones fast.</p>
+  </div>
+  <div class="who">
+    <p>Frontend and mobile engineer at Adobe. Before that MakeMyTrip, OLX, Spinny and POPxo.</p>
+    <div class="row"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#mentoring">Get mentored</a></div>
+  </div>
 </section>
 
-<section class="footer-below" style="margin-top: 50px;">
-    <div class="container">
-    	<button class="btn gototop" id="scrollToTop"><i class="fa fa-2x fa-angle-double-up" id="scrollToTop"></i></button>
-      	<div class="row">
-        	<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-          		<br><br>Have a look at my resume. Click <a href="https://arpitmalik.github.io/myresume/">here.</a><br><br><br>
-        	</div>
-      	</div>
+<section class="band exp" id="work"><div class="in">
+  <h2>Seven years of shipping frontends</h2>
+  <div class="jobs">
+    <article class="job">
+      <div><h3>Adobe</h3><p>Computer Scientist<br>December 2025 to now</p></div>
+      <ul><li>Working on Adobe Target and Experimentation Accelerator, the tools teams use to run and learn from A/B tests.</li><li>Built the AI Insights tab in Adobe Target, a new feature, now in beta, that helps teams read a test and decide what to do next.</li><li>React and JavaScript, with Java and Spring Boot alongside.</li></ul>
+      <div class="fig"><b>SPOT</b><span>Award for work on Experimentation Accelerator</span></div>
+    </article>
+    <article class="job">
+      <div><h3>MakeMyTrip</h3><p>Senior Software Engineer II<br>March 2023 to November 2025</p></div>
+      <ul><li>Led a PWA and a React Native app from first commit to production, including the architecture.</li><li>Built the visa booking funnel for travel partners on top of the consumer one.</li><li>Scaled B2B apps used by travel partners across India, on web and React Native.</li></ul>
+      <div class="fig"><b>67.3%</b><span>better PWA performance</span></div>
+    </article>
+    <article class="job">
+      <div><h3>OLX Group</h3><p>Software Engineer<br>May 2021 to March 2023</p></div>
+      <ul><li>Led three frontend engineers and two interns building an inventory and transaction system.</li><li>Brought in New Relic and PagerDuty, so problems were caught and answered sooner.</li></ul>
+      <div class="fig"><b>9</b><span>countries using the system</span></div>
+    </article>
+    <article class="job">
+      <div><h3>Spinny</h3><p>Software Development Engineer<br>June 2020 to May 2021</p></div>
+      <ul><li>Built the inventory system the team used to buy and sell cars.</li><li>Sped it up with React lazy loading and CSS sprites.</li></ul>
+      <div class="fig"><b>90%</b><span>better app performance</span></div>
+    </article>
+    <article class="job">
+      <div><h3>POPxo</h3><p>Software Development Engineer<br>April 2019 to June 2020</p></div>
+      <ul><li>Joined as an intern and played a major part in the website revamp.</li><li>Added server-side rendering, lazy loading, code splitting and more languages.</li><li>Mentored three frontend interns.</li></ul>
+      <div class="fig"><b>30%</b><span>better page speed</span></div>
+    </article>
+  </div>
+  <p class="early">Earlier: React and frontend internships at KindKonnect Technologies and HackSociety, 2017 to 2019.</p>
+</div></section>
+
+<section class="band trav" id="travlet"><div class="in">
+  <div class="tell">
+    <h2>Travlet, a calm budget for every trip</h2>
+    <p>My own app, from the first sketch to the server. Set a budget for a trip and it tells you what you can spend today. It works offline and handles more than 160 currencies.</p>
+    <ul class="picks">
+      <li><button type="button" aria-pressed="true"><b>Spending, day by day</b><span>What you can spend today, updated as you go.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Who owes whom</b><span>The fewest payments that settle the whole group.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>Where it went</b><span>Every category, as a share of the trip.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>The trip, recapped</b><span>A card to share when you are home.</span></button></li>
+    </ul>
+    <div class="row"><a class="btn" href="https://travlet.app">Visit travlet.app</a></div>
+  </div>
+  <div class="deck" id="deck">
+    <div class="shot" data-at="0"><img src="img/chart-light.jpg" width="240" alt="Travlet trip screen with a daily spending chart" loading="lazy"><img src="img/chart.jpg" width="240" alt="" loading="lazy"></div>
+    <div class="shot" data-at="1"><img src="img/settle-light.jpg" width="240" alt="Travlet settle up screen" loading="lazy"><img src="img/settle.jpg" width="240" alt="" loading="lazy"></div>
+    <div class="shot" data-at="2"><img src="img/breakdown-light.jpg" width="240" alt="Travlet trip breakdown by category" loading="lazy"><img src="img/breakdown.jpg" width="240" alt="" loading="lazy"></div>
+    <div class="shot" data-at="3"><img src="img/recap-light.jpg" width="240" alt="Travlet trip recap screen" loading="lazy"><img src="img/recap.jpg" width="240" alt="" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="band mentor" id="mentoring"><div class="in">
+  <div class="two">
+    <h2>Preparing for a frontend interview? Practise with me.</h2>
+    <div>
+      <p class="lead">I help frontend developers one to one: mock interviews, resume reviews and honest career advice, from someone who has worked at Adobe, MakeMyTrip and OLX.</p>
+      <div class="row"><a class="btn light" href="https://topmate.io/arpitmalik">Book a call on Topmate</a></div>
+      <p class="score"><b>5/5</b><span>from 14 ratings.<br><a href="https://topmate.io/arpitmalik">Read all 12 testimonials</a></span></p>
+      <ul class="badges" aria-label="Topmate badges">
+        <li><img loading="lazy" src="img/badge-top5.png" width="84" height="84" alt="Top 5%"></li>
+        <li><img loading="lazy" src="img/badge-choice.png" width="84" height="84" alt="People's Choice"></li>
+        <li><img loading="lazy" src="img/badge-care.png" width="84" height="84" alt="Community Care"></li>
+        <li><img loading="lazy" src="img/badge-builders.png" width="84" height="84" alt="Builders '23"></li>
+      </ul>
     </div>
-</section>
-<!-- End of Footer Section -->
+  </div>
+  <div class="quotes">
+    <figure><blockquote>“The session significantly boosted my confidence.”</blockquote><figcaption><b>Snehal Hule</b><br>Mock interview, August 2026</figcaption></figure>
+    <figure><blockquote>“The session wasn’t generic advice, it was specific, direct, and immediately implementable.”</blockquote><figcaption><b>Shubham Bhagat</b><br>Career session, February 2026</figcaption></figure>
+    <figure><blockquote>“…actually assessed my resume and linkedin and gave me the essential pointers to improve.”</blockquote><figcaption><b>Ritik Gupta</b><br>Resume review, May 2026</figcaption></figure>
+  </div>
+  <ul class="svc">
+    <li><a href="https://topmate.io/arpitmalik"><b>Mock frontend interview</b><span>React, JavaScript and system design, with detailed feedback</span><i>60 min</i><em>Book</em></a></li>
+    <li><a href="https://topmate.io/arpitmalik"><b>Mentorship session</b><span>Your growth, your projects and where to go next</span><i>60 min</i><em>Book</em></a></li>
+    <li><a href="https://topmate.io/arpitmalik"><b>Resume review</b><span>Get your frontend resume noticed</span><i>20 min</i><em>Book</em></a></li>
+    <li><a href="https://topmate.io/arpitmalik"><b>Quick chat</b><span>One question about frontend, career or a project</span><i>30 min</i><em>Book</em></a></li>
+  </ul>
+</div></section>
 
-<script type="text/javascript">
+<section class="band videos onink" id="videos"><div class="in">
+  <div class="reel" id="reel">
+    <a href="https://www.instagram.com/arpitcodes/reel/DgJ_liWJ2Hc/" data-reel="DgJ_liWJ2Hc" aria-label="Play Day 30, state management"><img src="img/reel-30.jpg" width="240" alt="Reel cover: Day 30, state management" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span></a>
+  </div>
+  <div>
+    <h2>30 days, 30 frontend concepts</h2>
+    <p class="lead">A video a day on Instagram, each explaining one idea without the jargon. It starts with what happens when you open a web page and ends with managing state in React.</p>
+    <ul class="more-reels">
+      <li><a href="https://www.instagram.com/arpitcodes/reel/DgHUwFSsHDU/"><img src="img/reel-29.jpg" width="160" alt="" loading="lazy"><span>Day 29, React re-renders</span></a></li>
+      <li><a href="https://www.instagram.com/arpitcodes/reel/DgHT-bgsPQ3/"><img src="img/reel-28.jpg" width="160" alt="" loading="lazy"><span>Day 28, the virtual DOM</span></a></li>
+      <li><a href="https://www.instagram.com/arpitcodes/reel/DdL-etBMJWc/"><img src="img/reel-0.jpg" width="160" alt="" loading="lazy"><span>Day 0, how it began</span></a></li>
+    </ul>
+    <div class="row"><a class="btn" href="https://www.instagram.com/arpitcodes/">Follow @arpitcodes</a></div>
+  </div>
+</div></section>
 
-	//jQuery for project images.
-	$("#cake").flip();
-	$("#cabin").flip();
-	$("#circus").flip();
-	$("#game").flip();
-	$("#safe").flip();
-	$("#submarine").flip();
+<section class="band tools" id="tools"><div class="in">
+  <h2>Small tools for small annoyances</h2>
+  <div class="pair">
+    <article>
+      <h3>Uncheck GitHub</h3>
+      <p>A Chrome extension that clears every “Viewed” tick on a pull request, so you can review it again from the top. <a href="https://github.com/arpitmalik/uncheck-github-extension">See the code</a></p>
+      <div class="demo files">
+        <div id="files"></div>
+        <button class="btn fill" id="uncheck">Uncheck viewed files</button>
+      </div>
+    </article>
+    <article>
+      <h3>Audiobook speed calculator</h3>
+      <p>How long will it really take at 1.5x? Part of a small, installable time calculator. <a href="https://arpitmalik.github.io/timeCalculator/">Open the full one</a></p>
+      <div class="demo">
+        <div>
+          <label>Hours of audio <input type="number" id="hours" min="0" max="200" step="0.5" value="11.5"></label>
+          <label>Speed, <span id="rate" style="margin-right:auto">1.5x</span> <input type="range" id="speed" min="1" max="3" step="0.25" value="1.5"></label>
+        </div>
+        <div><output id="left" for="hours speed">7h 40m</output><p id="saved">3h 50m saved</p></div>
+      </div>
+    </article>
+  </div>
+  <ul class="more">
+    <li><a href="https://x.com/MeProgressBot"><b>Progress Bot</b><span>A Twitter bot I ran in 2021. Post with #CallingItProgress and it cheered you on. It made 626 posts.</span><em>See its posts</em></a></li>
+  </ul>
+</div></section>
 
-	//scroll to top button animation
-	$('#scrollToTop').click(function(){
-    	$("html, body").animate({scrollTop : 0}, 1000);
- 	 });
+<section class="band about" id="about"><div class="in">
+  <div>
+    <h2>A bit about me</h2>
+    <p class="lead">I live in Noida, India. I enjoy building frontend systems that scale, making them faster, and working through hard product problems on web, mobile and PWA. I've led teams, built products from scratch, and shipped features used by millions of people.</p>
+  </div>
+  <div>
+    <dl>
+      <dt>Core</dt><dd>React, React Native, TypeScript, JavaScript, HTML and CSS</dd>
+      <dt>Also</dt><dd>GraphQL, Redux, Node.js, PWAs, Java, Spring Boot</dd>
+      <dt>Studied</dt><dd>B.Tech in Electronics and Communication, Maharaja Surajmal Institute of Technology, 2015 to 2019</dd>
+    </dl>
+  </div>
+</div></section>
 
-	$(document).ready(function() {
-	//Preloader
-		$(window).on("load", function() {
-			preloaderFadeOutTime = 500;
-			function hidePreloader() {
-				var preloader = $('.spinner-wrapper');
-				preloader.fadeOut(preloaderFadeOutTime);
-			}
-			hidePreloader();
-		});
-	});
-</script>
+<section class="band contact onink" id="contact"><div class="in">
+  <h2>Building something? Write to me.</h2>
+  <a class="mail" href="mailto:arpitmalik04@gmail.com">arpitmalik04@gmail.com</a>
+  <div class="row">
+    <a class="btn" href="https://www.linkedin.com/in/arpitmalik">LinkedIn</a>
+    <a class="btn" href="https://github.com/arpitmalik">GitHub</a>
+    <a class="btn" href="https://www.instagram.com/arpitcodes/">Instagram</a>
+    <a class="btn" href="resume/">Resume</a>
+  </div>
+  <footer>Designed and built by Arpit Malik, 2026.</footer>
+</div></section>
+</main>
 
+<script>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* light and dark. Starts light, then remembers the choice */
+const root=document.documentElement,sw=$('#mode');
+let want;
+const setMode=m=>{want=root.dataset.mode=m;sw.setAttribute('aria-pressed',m==='dark');
+  $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--main').trim()||'#93cdff';
+  try{localStorage.setItem('mode',m)}catch{}};
+let saved='light';try{saved=localStorage.getItem('mode')||'light'}catch{}
+setMode(saved==='dark'?'dark':'light');
+sw.onclick=()=>{
+  const next=want=want==='dark'?'light':'dark';
+  if(calm||!document.startViewTransition)return setMode(next);
+  const b=sw.getBoundingClientRect(),x=b.left+b.width/2,y=b.top+b.height/2,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  const swap=async()=>{setMode(next);
+    const d=$('#deck').getBoundingClientRect();if(d.bottom<0||d.top>innerHeight)return;
+    const need=$$(next==='dark'?'.shot img+img':'.shot img:first-child');need.forEach(i=>i.loading='eager');
+    await Promise.race([Promise.all(need.map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,900))])};
+  document.startViewTransition(swap).ready.then(()=>root.animate(
+    {clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},
+    {duration:700,easing:'cubic-bezier(.45,0,.15,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
+};
+
+/* hero: letters stretch towards the cursor. Transforms only, so nothing is laid out again */
+const hero=$('#hero'),letters=[];
+$$('#name .w').forEach(w=>{w.innerHTML=[...w.textContent].map(l=>`<i>${l}</i>`).join('');letters.push(...w.children)});
+if(!calm){
+  let mid=[],now=letters.map(()=>1),at=null,raf=0,reach=1;
+  const measure=()=>{mid=letters.map(l=>{const b=l.getBoundingClientRect();return b.left+b.width/2});reach=innerWidth*.13};
+  const step=()=>{let busy=false;
+    letters.forEach((l,i)=>{const to=at===null?1:1+.62*Math.exp(-(((at-mid[i])/reach)**2));
+      if(Math.abs(to-now[i])>.002){now[i]+=(to-now[i])*.16;busy=true;l.style.transform=`scaleY(${now[i].toFixed(3)})`}});
+    raf=busy?requestAnimationFrame(step):0};
+  const aim=x=>{at=x;raf||=requestAnimationFrame(step)};
+  const wave=()=>{const t0=performance.now();const go=t=>{const p=(t-t0)/1300;if(p<1&&!moved){aim(innerWidth*(-.15+1.3*p));requestAnimationFrame(go)}else if(!moved)aim(null)};requestAnimationFrame(go)};
+  let moved=false;
+  addEventListener('resize',measure);
+  (document.fonts?.ready||Promise.resolve()).then(()=>{measure();wave()});
+  hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){moved=true;aim(e.clientX)}});
+  hero.addEventListener('pointerleave',()=>aim(null));
+}
+
+/* reel: the Instagram player loads only when asked for */
+$('[data-reel]').onclick=e=>{
+  if(e.metaKey||e.ctrlKey)return;
+  e.preventDefault();
+  $('#reel').innerHTML=`<iframe src="https://www.instagram.com/reel/${e.currentTarget.dataset.reel}/embed/" title="Instagram video: 30 days, 30 frontend concepts" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  $('#reel iframe').focus();
+};
+
+/* travlet: the picked screen comes to the front, the rest fan out behind it */
+const shots=$$('#deck .shot'),picks=$$('.picks button');
+const pick=n=>{shots.forEach((e,i)=>e.dataset.at=(i-n+shots.length)%shots.length);picks.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+picks.forEach((b,i)=>b.onclick=()=>pick(i));
+shots.forEach((e,i)=>e.onclick=()=>pick(i));
+
+/* extension demo */
+$('#files').innerHTML=['Cart.tsx','useCheckout.ts','PriceRow.tsx','Cart.test.tsx'].map((f,i)=>`<label><code>${f}</code><span><input type="checkbox" id="f${i}" checked> Viewed</span></label>`).join('');
+const un=$('#uncheck'),boxes=$$('#files input');
+const sync=()=>{un.textContent=boxes.some(b=>b.checked)?'Uncheck viewed files':'All clear. Tick them again'};
+boxes.forEach(b=>b.onchange=sync);
+un.onclick=()=>{const to=!boxes.some(b=>b.checked);boxes.forEach((b,i)=>setTimeout(()=>{b.checked=to;sync()},calm?0:i*90))};
+
+/* audiobook demo */
+const hm=m=>`${Math.floor(m/60)}h ${m%60}m`;
+const calc=()=>{const total=Math.round(Math.max(0,Math.min(200,+$('#hours').value||0))*60),s=+$('#speed').value,left=Math.round(total/s);
+  $('#rate').textContent=s+'x';$('#left').textContent=hm(left);$('#saved').textContent=hm(total-left)+' saved'};
+$('#hours').oninput=$('#speed').oninput=calc;calc();
+
+}</script>
 </body>
 </html>
