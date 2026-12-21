@@ -249,7 +249,7 @@ shots.forEach((e,i)=>e.onclick=()=>{if(!swiped)pick(i)});
 if(!calm){
   const wide=matchMedia('(min-width:941px) and (hover:hover)'),areas=[deck,$('.picks')];let seen=false,timer=0;
   const busy=()=>areas.some(a=>a.matches(':hover')||a.querySelector(':focus-visible'));
-  const plan=()=>{clearTimeout(timer);if(seen&&wide.matches&&!document.hidden)timer=setTimeout(()=>{if(!busy())pick((shots.indexOf(front())+1)%shots.length);plan()},3500)};
+  const plan=()=>{clearTimeout(timer);if(seen&&wide.matches&&!document.hidden)timer=setTimeout(()=>{if(!busy())pick((shots.indexOf(front())+1)%shots.length);plan()},2000)};
   new IntersectionObserver(e=>{seen=e[0].isIntersecting;plan()},{threshold:.5}).observe(deck);
   areas.forEach(a=>a.addEventListener('pointerleave',plan));
   wide.addEventListener('change',plan);document.addEventListener('visibilitychange',plan);
