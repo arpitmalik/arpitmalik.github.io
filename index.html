@@ -244,6 +244,17 @@ deck.addEventListener('pointerup',e=>{if(from&&e.pointerId===from.id)drop(Math.a
 deck.addEventListener('pointercancel',()=>drop(false));
 shots.forEach((e,i)=>e.onclick=()=>{if(!swiped)pick(i)});
 
+/* desktop only: the screens change by themselves. They wait while someone hovers over or tabs into the phones or the list,
+   and while the section is off screen. Never runs for people who ask for less motion */
+if(!calm){
+  const wide=matchMedia('(min-width:941px) and (hover:hover)'),areas=[deck,$('.picks')];let seen=false,timer=0;
+  const busy=()=>areas.some(a=>a.matches(':hover')||a.querySelector(':focus-visible'));
+  const plan=()=>{clearTimeout(timer);if(seen&&wide.matches&&!document.hidden)timer=setTimeout(()=>{if(!busy())pick((shots.indexOf(front())+1)%shots.length);plan()},3500)};
+  new IntersectionObserver(e=>{seen=e[0].isIntersecting;plan()},{threshold:.5}).observe(deck);
+  areas.forEach(a=>a.addEventListener('pointerleave',plan));
+  wide.addEventListener('change',plan);document.addEventListener('visibilitychange',plan);
+}
+
 }</script>
 <!-- Cloudflare Web Analytics: page views only, no cookies -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8faa55372cac480b909ca95d32c57a87"}'></script>
